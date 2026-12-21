@@ -2,26 +2,26 @@
   "usgs-earthquakes": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 718,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 99,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "noaa-swpc-xray-flares": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 84,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 253,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "noaa-swpc-planetary-k-index": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 25,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 21,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "gdelt-events-v2": {
     "status": "down",
     "http_status": 404,
-    "response_ms": 87,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 82,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "yahoo-finance-yfinance": {
     "status": "not_checked",
@@ -30,591 +30,589 @@
   "open-meteo": {
     "status": "down",
     "http_status": 400,
-    "response_ms": 125,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 73,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "world-bank-indicators": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 77,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 132,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "restcountries": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 160,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 128,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "open-notify-iss": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 3285,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 194,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "usgs-water-services": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 14028,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 8279,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "usaspending": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 650,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 178,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "federal-register": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 56,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 30,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "uk-police-data": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 2225,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 476,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "census-geocoder": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 168,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 150,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "uk-bank-holidays": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 106,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 58,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "eurostat": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 390,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 388,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "worldbank-countries": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 53,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 48,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "imf-datamapper": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 445,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 757,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "ecb-fx": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 1029,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 4196,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "oecd-stats": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 889,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 435,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "un-comtrade": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 1194,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 690,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "frankfurter": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 193,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 153,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "coingecko-simple-price": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 58,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 40,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "exchangerate-host": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 224,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 186,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "bank-of-canada-valet": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 90,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 174,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "treasury-fiscal-data": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 315,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 283,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "fawazahmed0-currency-api": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 52,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 25,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "zippopotamus": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 53,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 48,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "osm-nominatim": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 395,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 377,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "ip-api": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 28,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 19,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "overpass-api": {
     "status": "down",
     "http_status": 502,
-    "response_ms": 564,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 501,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "countries-now": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 81,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 70,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "open-meteo-air-quality": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 394,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 384,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "nws-api": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 228,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 73,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "nws-alerts": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 183,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 243,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "met-norway": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 597,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 571,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "uk-carbon-intensity": {
     "status": "down",
     "http_status": 500,
-    "response_ms": 1906,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 1983,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "noaa-tides-currents": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 207,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 262,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "wheretheiss": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 3691,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 1417,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "sunrise-sunset": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 118,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 49,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "open-notify-astros": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 128,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 136,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "disease-sh": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 734,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 297,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "openfda-drug-event": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 937,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 922,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "who-gho": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 758,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 493,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "pubchem": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 99,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 92,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "ncbi-eutils": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 178,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 136,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "gbif": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 1583,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 2445,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "inaturalist": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 1526,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 1344,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "usgs-elevation": {
-    "status": "down",
-    "http_status": null,
-    "response_ms": null,
-    "error": "HTTPSConnectionPool(host='epqs.nationalmap.gov', port=443): Read timed out. (read timeout=15)",
-    "checked_at": "2026-12-20T11:28:51Z"
+    "status": "up",
+    "http_status": 200,
+    "response_ms": 536,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "jsonplaceholder": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 69,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 34,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "pokeapi": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 55,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 45,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "thecatapi": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 147,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 125,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "dogapi": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 573,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 323,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "chucknorris": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 400,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 432,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "official-joke-api": {
     "status": "down",
     "http_status": 503,
-    "response_ms": 115,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 97,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "advice-slip": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 305,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 335,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "zenquotes": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 115,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 120,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "open-library": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 759,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 370,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "itunes-search": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 262,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 271,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "wikipedia-api": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 125,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 29,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "wikidata-sparql": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 84,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 195,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "hacker-news": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 99,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 135,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "randomuser": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 118,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 109,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "bored-api": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 89,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 94,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "fruityvice": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 488,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 469,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "agify": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 211,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 126,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "genderize": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 196,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 199,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "nationalize": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 219,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 199,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "thesportsdb": {
     "status": "down",
     "http_status": 403,
-    "response_ms": 82,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 61,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "citybikes": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 408,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 390,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "tfl-line-status": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 193,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 188,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "opensky-network": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 403,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 325,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "met-museum": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 179,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 180,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "art-institute-chicago": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 330,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 292,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "github-api": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 28,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 159,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "gitlab-api": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 242,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 1563,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "npm-registry": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 48,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 31,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "pypi-json": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 23,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 15,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "cratesio": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 94,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 103,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "deezer": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 365,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 272,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "musicbrainz": {
     "status": "down",
     "http_status": 503,
-    "response_ms": 478,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 474,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "lyrics-ovh": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 569,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 471,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "xkcd": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 120,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 98,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "thecocktaildb": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 239,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 492,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "themealdb": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 173,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 374,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "deck-of-cards": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 111,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 116,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "opentdb": {
-    "status": "down",
-    "http_status": null,
-    "response_ms": null,
-    "error": "HTTPSConnectionPool(host='opentdb.com', port=443): Max retries exceeded with url: /api.php?amount=3 (Caused by ConnectTimeoutError(<HTTPSConnection(host='opentdb.com', port=443) at 0x7f1ea2edbef0>, 'C",
-    "checked_at": "2026-12-20T11:28:51Z"
+    "status": "up",
+    "http_status": 200,
+    "response_ms": 99,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "studio-ghibli": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 137,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 99,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "rick-and-morty": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 92,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 99,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "swapi": {
     "status": "up",
     "http_status": 200,
     "response_ms": 106,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "hp-api": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 192,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 183,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "nager-date": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 146,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 129,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "free-dictionary": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 93,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 114,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "color-api": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 110,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 56,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "ipinfo": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 88,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 53,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "data-gov-sg-weather": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 726,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 783,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "statcan": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 3499,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 124,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "canada-open-data": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 237,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 195,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "postcodes-io": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 116,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 95,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "catfact-ninja": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 236,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 84,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "kanye-rest": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 80,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 82,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "bacon-ipsum": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 150,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 147,
+    "checked_at": "2026-12-21T13:58:58Z"
   },
   "universities-list": {
     "status": "up",
     "http_status": 200,
-    "response_ms": 77,
-    "checked_at": "2026-12-20T11:28:51Z"
+    "response_ms": 16,
+    "checked_at": "2026-12-21T13:58:58Z"
   }
 }
